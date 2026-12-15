@@ -2,7 +2,7 @@ package fuzs.armorstatues.common.init;
 
 import fuzs.armorstatues.common.ArmorStatues;
 import fuzs.armorstatues.common.world.entity.decoration.ArmorStandStatueImpl;
-import fuzs.puzzleslib.common.api.init.v3.registry.RegistryManager;
+import fuzs.puzzleslib.common.api.init.v4.registrar.RegistryManager;
 import fuzs.statuemenus.common.api.v1.world.inventory.StatueMenu;
 import net.minecraft.core.Holder;
 import net.minecraft.world.entity.decoration.ArmorStand;

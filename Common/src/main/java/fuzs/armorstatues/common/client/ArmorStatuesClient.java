@@ -8,7 +8,7 @@ import fuzs.armorstatues.common.client.handler.DataSyncTickHandler;
 import fuzs.armorstatues.common.init.ModRegistry;
 import fuzs.armorstatues.common.world.inventory.data.ArmorStandScreenTypes;
 import fuzs.puzzleslib.common.api.client.core.v1.ClientModConstructor;
-import fuzs.puzzleslib.common.api.client.core.v1.context.MenuScreensContext;
+import fuzs.puzzleslib.common.api.client.core.v1.context.BuiltInClientContentContext;
 import fuzs.puzzleslib.common.api.client.event.v1.ClientTickEvents;
 import fuzs.puzzleslib.common.api.client.event.v1.entity.player.InteractionInputEvents;
 import fuzs.puzzleslib.common.api.client.event.v1.gui.ScreenEvents;
@@ -47,8 +47,8 @@ public class ArmorStatuesClient implements ClientModConstructor {
 
     @SuppressWarnings("Convert2MethodRef")
     @Override
-    public void onRegisterMenuScreens(MenuScreensContext context) {
-        context.registerMenuScreen(ModRegistry.ARMOR_STAND_MENU_TYPE.value(),
+    public void onRegisterBuiltInClientContent(BuiltInClientContentContext context) {
+        context.registerMenuScreen(ModRegistry.ARMOR_STAND_MENU_TYPE,
                 (StatueMenu menu, Inventory inventory, Component component) -> {
                     return StatueScreenFactory.createLastScreenType(menu, inventory, component);
                 });
