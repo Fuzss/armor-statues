@@ -1,14 +1,14 @@
 {
-  "armorstatues.configuration.client_command_delay": "Client Command Delay",
-  "armorstatues.configuration.client_command_delay.button": "Edit",
-  "armorstatues.configuration.client_command_delay.tooltip": "§eThe delay in ticks for sending queued client commands for editing armor stands to the server. Increase this values if commands are sent too quickly and the server fails to process all of them.§r\n§6Default Value: 20§r\n§eValue Range: > 20§r",
-  "armorstatues.configuration.override_client_permissions_check": "Override Client Permissions Check",
-  "armorstatues.configuration.override_client_permissions_check.button": "Edit",
-  "armorstatues.configuration.override_client_permissions_check.tooltip": "§eDo not check if the client has the necessary permission level for executing the '/data' command when trying to edit an armor stand. Useful when the current server is using custom permissions handling.§r\n§6Default Value: false§r",
+  "armorstatues.configuration.option.armorstatues.client.toml.client_command_delay": "Client Command Delay",
+  "armorstatues.configuration.option.armorstatues.client.toml.client_command_delay.button": "Edit",
+  "armorstatues.configuration.option.armorstatues.client.toml.client_command_delay.tooltip": "§eThe delay in ticks for sending queued client commands for editing armor stands to the server. Increase this values if commands are sent too quickly and the server fails to process all of them.§r\n§6Default Value: 20§r\n§eValue Range: > 20§r",
+  "armorstatues.configuration.option.armorstatues.client.toml.override_client_permissions_check": "Override Client Permissions Check",
+  "armorstatues.configuration.option.armorstatues.client.toml.override_client_permissions_check.button": "Edit",
+  "armorstatues.configuration.option.armorstatues.client.toml.override_client_permissions_check.tooltip": "§eDo not check if the client has the necessary permission level for executing the '/data' command when trying to edit an armor stand. Useful when the current server is using custom permissions handling.§r\n§6Default Value: false§r",
+  "armorstatues.configuration.option.armorstatues.client.toml.use_vanilla_tweaks_triggers": "Use Vanilla Tweaks Triggers",
+  "armorstatues.configuration.option.armorstatues.client.toml.use_vanilla_tweaks_triggers.button": "Edit",
+  "armorstatues.configuration.option.armorstatues.client.toml.use_vanilla_tweaks_triggers.tooltip": "§eAllows for using this mod on a server without it (like a vanilla server) when the Vanilla Tweaks Armor Statues data pack is installed without the need for being a server operator.§r\n§6Download the Vanilla Tweaks Armor Statues data pack from here: https://vanillatweaks.net/§r\n§eDefault Value: false§r",
   "armorstatues.configuration.section.armorstatues.client.toml": "%s Client Settings",
   "armorstatues.configuration.section.armorstatues.client.toml.title": "%s Client Configuration",
-  "armorstatues.configuration.title": "%s Configuration",
-  "armorstatues.configuration.use_vanilla_tweaks_triggers": "Use Vanilla Tweaks Triggers",
-  "armorstatues.configuration.use_vanilla_tweaks_triggers.button": "Edit",
-  "armorstatues.configuration.use_vanilla_tweaks_triggers.tooltip": "§eAllows for using this mod on a server without it (like a vanilla server) when the Vanilla Tweaks Armor Statues data pack is installed without the need for being a server operator.§r\n§6Download the Vanilla Tweaks Armor Statues data pack from here: https://vanillatweaks.net/§r\n§eDefault Value: false§r"
+  "armorstatues.configuration.title": "%s Configuration"
 }
